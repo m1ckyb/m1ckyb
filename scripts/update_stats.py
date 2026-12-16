@@ -99,7 +99,7 @@ def render_block(stats: dict) -> str:
         badges.append(
             f'  <a href="{repo["url"]}"><img src="{badge("Last Tinkered", repo["name"], "1abc9c")}" alt="Last Tinkered"></a>'
         )
-    return '<p align="left">\n' + "\n".join(badges) + "\n</p>"
+    return '<p align="center">\n' + "\n".join(badges) + "\n</p>"
 
 
 def main() -> int:

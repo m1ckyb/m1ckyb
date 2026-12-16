@@ -1,10 +1,17 @@
-# 👋 Hi, I'm @m1ckyb
+<div align="center">
 
-- 👀 I'm interested in playing around with **Home Assistant**, self-hosting, automation, and tinkering with things until they work the way I want.
-- <img src="https://healthchecks.io/badge/5bd6b57d-97aa-43a7-8d88-c3183a/w6ZIpAHu-2.svg" alt="health">
+# 👋 Hey, I'm Michael (`@m1ckyb`)
+
+**Home Assistant tinkerer · Self-hoster · Automation & homelab enthusiast**
+
+<p>
+  <img src="https://healthchecks.io/badge/5bd6b57d-97aa-43a7-8d88-c3183a/w6ZIpAHu-2.svg" alt="Homelab Health">
+</p>
+
+</div>
 
 <!-- STATS:START -->
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Public%20Repos-28-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Public Repos">
   <img src="https://img.shields.io/badge/Starred%20Repos-75-f1c40f?style=flat-square&logo=github&logoColor=white" alt="Starred Repos">
   <img src="https://img.shields.io/badge/Stars%20Earned-2-e67e22?style=flat-square&logo=github&logoColor=white" alt="Stars Earned">
@@ -14,33 +21,57 @@
 </p>
 <!-- STATS:END -->
 
----
+<br>
 
 ## 🛠️ Things I've Built
 
-- **[Librarrarian](https://github.com/m1ckyb/Librarrarian)** — Distributed video transcoding cluster with a central web dashboard that automatically converts media libraries to modern, space-efficient codecs, integrating with Plex, Jellyfin, and the *arr suite.
-- **[RouteGhost](https://github.com/m1ckyb/RouteGhost)** — Security-focused Python app for temporarily exposing local services via rotating subdomains, dynamic Traefik routing, and automated firewall control (Cloudflare, UniFi UDM Pro, Traefik/Redis, MQTT, and Home Assistant).
-- **[FuelApp](https://github.com/m1ckyb/FuelApp)** — Standalone NSW & TAS fuel station price monitor with InfluxDB historical tracking, a web dashboard, and Home Assistant MQTT discovery.
-- **[SipWise](https://github.com/m1ckyb/sipwise)** — Real-time Blood Alcohol Content (BAC) calculator and drink consumption tracker web app.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/m1ckyb/Librarrarian">🎬 Librarrarian</a></strong><br>
+      <sub><code>Python</code> · <code>Docker</code> · <code>Plex / Jellyfin / *arr</code></sub><br><br>
+      Distributed video transcoding cluster with a central web dashboard that automatically converts media libraries to modern, space-efficient codecs.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/m1ckyb/RouteGhost">👻 RouteGhost</a></strong><br>
+      <sub><code>Python</code> · <code>Traefik</code> · <code>Cloudflare</code> · <code>UniFi</code> · <code>MQTT</code></sub><br><br>
+      Temporarily exposes local services via rotating subdomains, dynamic Traefik routing, and automated firewall control integrated with Home Assistant.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/m1ckyb/FuelApp">⛽ FuelApp</a></strong><br>
+      <sub><code>Python</code> · <code>InfluxDB</code> · <code>MQTT</code> · <code>Home Assistant</code></sub><br><br>
+      Standalone NSW &amp; TAS fuel station price monitor with historical InfluxDB tracking, a web dashboard, and Home Assistant MQTT auto-discovery.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/m1ckyb/sipwise">🍺 SipWise</a></strong><br>
+      <sub><code>TypeScript</code> · <code>Web App</code></sub><br><br>
+      Real-time Blood Alcohol Content (BAC) calculator and drink consumption tracker web application.
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
 ## 🔧 Things Modified
 
 <p align="center">
-  <img src="https://github.com/m1ckyb/m1ckyb/raw/main/images/put_a_clock_in_it_it_something.jpg" alt="Put a clock in it or something" width="320"><br>
-  <em>"I don't know, Herb. People are afraid of new things. You should have taken an existing product and put a clock in it."</em>
+  <img src="https://github.com/m1ckyb/m1ckyb/raw/main/images/put_a_clock_in_it_it_something.jpg" alt="Put a clock in it or something" width="300"><br>
+  <sub><em>"I don't know, Herb. People are afraid of new things. You should have taken an existing product and put a clock in it."</em></sub>
 </p>
 
-- **[BYDPulse](https://github.com/m1ckyb/BYDPulse)** *(fork of [jasoisjaso/byd-nag-killer](https://github.com/jasoisjaso/byd-nag-killer))* — Adds a single-screen split-cockpit Home Launcher, Pulse Hub, and extra comfort/body controls for DiLink 5 BYD vehicles (built and tested on an AU BYD Sealion 7) on top of Nag Killer's core ADAS/DMS silencing.
-- **[GoogleFindMyToolsWebUi-MQTT](https://github.com/m1ckyb/GoogleFindMyToolsWebUi-MQTT)** *(fork of [P6g9YHK6/GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi))* — Self-hosted Google Find Hub tracker/phone polling web UI extended with Home Assistant add-on support, custom MQTT broker options, ingress fixes, and backup/restore improvements.
-- **[up_bank](https://github.com/m1ckyb/up_bank)** — Home Assistant integration for Up Bank accounts to track balances and outgoings.
+| Project | Based On | What's Changed |
+| :--- | :--- | :--- |
+| **[🚗 BYDPulse](https://github.com/m1ckyb/BYDPulse)** | [byd-nag-killer](https://github.com/jasoisjaso/byd-nag-killer) | Adds a single-screen split-cockpit Home Launcher, Pulse Hub, and comfort/body controls for DiLink 5 BYD vehicles (AU Sealion 7) on top of ADAS/DMS silencing. |
+| **[📍 GoogleFindMyToolsWebUi-MQTT](https://github.com/m1ckyb/GoogleFindMyToolsWebUi-MQTT)** | [GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi) | Adds Home Assistant add-on support, custom MQTT broker options, ingress fixes, and backup/restore improvements. |
+| **[💳 up_bank](https://github.com/m1ckyb/up_bank)** | — | Home Assistant integration for Up Bank accounts to track balances and outgoings. |
 
----
+<br>
 
 ## 🧰 Tech Stack & Homelab
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Home%20Assistant-41BDF5?style=flat-square&logo=homeassistant&logoColor=white" alt="Home Assistant">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -55,7 +86,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
 </p>
 
----
+<br>
 
 ## 📊 GitHub Stats
 
@@ -71,21 +102,29 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/default/3-stats.svg">
-    <img alt="GitHub Stats" src="profile-summary-card-output/github_dark/3-stats.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/default/1-repos-per-language.svg">
-    <img alt="Repos per Language" src="profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <img alt="GitHub Stats" src="profile-summary-card-output/github_dark/3-stats.svg" width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/default/4-productive-time.svg">
-    <img alt="Productive Time" src="profile-summary-card-output/github_dark/4-productive-time.svg">
+    <img alt="Productive Time" src="profile-summary-card-output/github_dark/4-productive-time.svg" width="49%">
   </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/default/1-repos-per-language.svg">
+    <img alt="Repos per Language" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg">
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/default/2-most-commit-language.svg">
+    <img alt="Most Commit Language" src="profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%">
+  </picture>
+</p>
+
+<br>
 
 ## 🐍 Contribution Snake
 
