@@ -1,9 +1,5 @@
 # 👋 Hi, I'm @m1ckyb
 
-<p align="center">
-  <img src="images/put_a_clock_in_it_it_something.jpg" alt="Put a clock in it or something" width="320">
-</p>
-
 - 👀 I'm interested in playing around with **Home Assistant**, self-hosting, automation, and tinkering with things until they work the way I want.
 - <img src="https://healthchecks.io/badge/5bd6b57d-97aa-43a7-8d88-c3183a/w6ZIpAHu-2.svg" alt="health">
 
@@ -21,6 +17,11 @@
 ---
 
 ## 🔧 Things Modified
+
+<p align="center">
+  <img src="https://github.com/m1ckyb/m1ckyb/raw/main/images/put_a_clock_in_it_it_something.jpg" alt="Put a clock in it or something" width="320"><br>
+  <em>"I don't know, Herb. People are afraid of new things. You should have taken an existing product and put a clock in it."</em>
+</p>
 
 - **[BYDPulse](https://github.com/m1ckyb/BYDPulse)** *(fork of [jasoisjaso/byd-nag-killer](https://github.com/jasoisjaso/byd-nag-killer))* — Adds a single-screen split-cockpit Home Launcher, Pulse Hub, and extra comfort/body controls for DiLink 5 BYD vehicles (built and tested on an AU BYD Sealion 7) on top of Nag Killer's core ADAS/DMS silencing.
 - **[GoogleFindMyToolsWebUi-MQTT](https://github.com/m1ckyb/GoogleFindMyToolsWebUi-MQTT)** *(fork of [P6g9YHK6/GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi))* — Self-hosted Google Find Hub tracker/phone polling web UI extended with Home Assistant add-on support, custom MQTT broker options, ingress fixes, and backup/restore improvements.
