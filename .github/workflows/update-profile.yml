@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  update-stats-and-snake:
+  update-profile:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -30,23 +30,6 @@ jobs:
             images/snake.svg
             images/snake-dark.svg?palette=github-dark
 
-      - name: Commit updated stats & snake
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md images/snake.svg images/snake-dark.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update profile stats and contribution snake"
-            git push
-          fi
-
-  update-summary-cards:
-    needs: update-stats-and-snake
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Generate GitHub Profile Summary Cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -54,3 +37,14 @@ jobs:
         with:
           USERNAME: m1ckyb
           UTC_OFFSET: "11"
+          AUTO_PUSH: false
+
+      - name: Commit updated stats, snake & summary cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md images/snake.svg images/snake-dark.svg profile-summary-card-output/github_dark profile-summary-card-output/default
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile stats, summary cards, and contribution snake"
+            git push
+          fi
