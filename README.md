@@ -16,8 +16,8 @@
   <img src="https://img.shields.io/badge/Starred%20Repos-75-f1c40f?style=flat-square&logo=github&logoColor=white" alt="Starred Repos">
   <img src="https://img.shields.io/badge/Stars%20Earned-2-e67e22?style=flat-square&logo=github&logoColor=white" alt="Stars Earned">
   <img src="https://img.shields.io/badge/Followers-3-3498db?style=flat-square&logo=github&logoColor=white" alt="Followers">
-  <img src="https://img.shields.io/badge/Contributions%20%281y%29-784-8e44ad?style=flat-square&logo=github&logoColor=white" alt="Yearly Contributions">
-  <a href="https://github.com/m1ckyb/BYDPulse"><img src="https://img.shields.io/badge/Last%20Tinkered-BYDPulse-1abc9c?style=flat-square&logo=github&logoColor=white" alt="Last Tinkered"></a>
+  <img src="https://img.shields.io/badge/Contributions%20%281y%29-651-8e44ad?style=flat-square&logo=github&logoColor=white" alt="Yearly Contributions">
+  <a href="https://github.com/m1ckyb/FuelApp"><img src="https://img.shields.io/badge/Last%20Tinkered-FuelApp-1abc9c?style=flat-square&logo=github&logoColor=white" alt="Last Tinkered"></a>
 </p>
 <!-- STATS:END -->
 
