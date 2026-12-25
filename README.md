@@ -50,6 +50,13 @@
       Real-time Blood Alcohol Content (BAC) calculator and drink consumption tracker web application.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>👁️ TornOverseer</strong> <sub><em>(Private)</em></sub><br>
+      <sub><code>Python</code> · <code>Docker</code> · <code>Home Assistant</code> · <code>MQTT</code> · <code>InfluxDB</code></sub><br><br>
+      Home Assistant add-on and standalone web dashboard for Torn City featuring live player tracking via MQTT auto-discovery, travel automations, YATA foreign stock &amp; restock prediction, live multi-trader profit calculations, browser push notifications, and native InfluxDB/Grafana streaming.
+    </td>
+  </tr>
 </table>
 
 <br>
