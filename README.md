@@ -70,6 +70,7 @@
 
 | Project | Based On | What's Changed |
 | :--- | :--- | :--- |
+| **[🎵 koito-pulse](https://github.com/m1ckyb/koito-pulse)** | [koito-spin](https://github.com/cooperstlogic/koito-spin) / [Koito](https://github.com/gabehf/koito) | Fork of Koito (built on `koito-spin`) adding a full login-gate UI (`KOITO_LOGIN_GATE=true`) and updated upstream fixes for self-hosted music scrobbling and listening stats. |
 | **[🚗 BYDPulse](https://github.com/m1ckyb/BYDPulse)** | [byd-nag-killer](https://github.com/jasoisjaso/byd-nag-killer) | Adds a single-screen split-cockpit Home Launcher, Pulse Hub, and comfort/body controls for DiLink 5 BYD vehicles (AU Sealion 7) on top of ADAS/DMS silencing. |
 | **[📍 GoogleFindMyToolsWebUi-MQTT](https://github.com/m1ckyb/GoogleFindMyToolsWebUi-MQTT)** | [GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi) | Adds Home Assistant add-on support, custom MQTT broker options, ingress fixes, and backup/restore improvements. |
 | **[💳 up_bank](https://github.com/m1ckyb/up_bank)** | [ha-up-bank](https://github.com/jay-oswald/ha-up-bank) | Forked and updated to keep the Home Assistant Up Bank integration working for tracking account balances and outgoings. |
