@@ -12,11 +12,11 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20Repos-29-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Public Repos">
+  <img src="https://img.shields.io/badge/Public%20Repos-25-2ea44f?style=flat-square&logo=github&logoColor=white" alt="Public Repos">
   <img src="https://img.shields.io/badge/Starred%20Repos-75-f1c40f?style=flat-square&logo=github&logoColor=white" alt="Starred Repos">
   <img src="https://img.shields.io/badge/Stars%20Earned-4-e67e22?style=flat-square&logo=github&logoColor=white" alt="Stars Earned">
   <img src="https://img.shields.io/badge/Followers-3-3498db?style=flat-square&logo=github&logoColor=white" alt="Followers">
-  <img src="https://img.shields.io/badge/Contributions%20%281y%29-652-8e44ad?style=flat-square&logo=github&logoColor=white" alt="Yearly Contributions">
+  <img src="https://img.shields.io/badge/Contributions%20%281y%29-667-8e44ad?style=flat-square&logo=github&logoColor=white" alt="Yearly Contributions">
   <a href="https://github.com/m1ckyb/BYDPulse"><img src="https://img.shields.io/badge/Last%20Tinkered-BYDPulse-1abc9c?style=flat-square&logo=github&logoColor=white" alt="Last Tinkered"></a>
 </p>
 <!-- STATS:END -->
